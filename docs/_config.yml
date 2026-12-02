@@ -68,6 +68,11 @@ collections:
     permalink: /:collection/:path/
     nav_exclude: true
     nav_order: false
+  series:
+    output: true
+    permalink: /:collection/:path/
+    nav_exclude:
+    nav_order: false
 
 ordered_collections:
   - posts
