@@ -63,15 +63,10 @@ collections:
     permalink: /:collection/:path/
     nav_exclude: false
     nav_order: 3
-  old_posts:
+  archive:
     output: true
     permalink: /:collection/:path/
     nav_exclude: true
-    nav_order: false
-  series:
-    output: true
-    permalink: /:collection/:path/
-    nav_exclude:
     nav_order: false
 
 ordered_collections:
